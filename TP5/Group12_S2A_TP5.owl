@@ -1,0 +1,308 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16/"
+     xml:base="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+     xmlns:untitled-ontology-16="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
+
+    <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#completedCourse -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#completedCourse">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#isEligibleFor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#isEligibleFor">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#hasCourseLevel -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#hasCourseLevel">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <owl:propertyDisjointWith rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#hasGPA"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#hasGPA -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#hasGPA">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#Course -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#Course"/>
+    
+
+
+    <!-- http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#Student -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#Student"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#Alice -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#Alice">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#Student"/>
+        <untitled-ontology-16:completedCourse rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#CS401"/>
+        <untitled-ontology-16:isEligibleFor rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#InternshipPreparationProgram"/>
+        <untitled-ontology-16:hasGPA rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3.5</untitled-ontology-16:hasGPA>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#Bob -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#Bob">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#Student"/>
+        <untitled-ontology-16:completedCourse rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#CS101"/>
+        <untitled-ontology-16:hasGPA rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3.8</untitled-ontology-16:hasGPA>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#CS101 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#CS101">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#Course"/>
+        <untitled-ontology-16:hasCourseLevel>Beginner</untitled-ontology-16:hasCourseLevel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#CS401 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#CS401">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#Course"/>
+        <untitled-ontology-16:hasCourseLevel>Advanced</untitled-ontology-16:hasCourseLevel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#Charlie -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#Charlie">
+        <rdf:type rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#Student"/>
+        <untitled-ontology-16:completedCourse rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#CS401"/>
+        <untitled-ontology-16:hasGPA rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2.5</untitled-ontology-16:hasGPA>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#InternshipPreparationProgram -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#InternshipPreparationProgram"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16/s">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16/gpa">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16/c">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>InternshipEligibilityRule</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#Student"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16/s"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#hasGPA"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16/s"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16/gpa"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                                        <swrl:builtin rdf:resource="http://www.w3.org/2003/11/swrlb#greaterThanOrEqual"/>
+                                        <swrl:arguments>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                <rdf:first rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16/gpa"/>
+                                                <rdf:rest>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                                        <rdf:first rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3.0</rdf:first>
+                                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                    </rdf:Description>
+                                                </rdf:rest>
+                                            </rdf:Description>
+                                        </swrl:arguments>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#completedCourse"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16/s"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16/c"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                                                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#Course"/>
+                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16/c"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                                <rdf:rest>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                        <rdf:first>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom"/>
+                                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#hasCourseLevel"/>
+                                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16/c"/>
+                                                                <swrl:argument2>Advanced</swrl:argument2>
+                                                            </rdf:Description>
+                                                        </rdf:first>
+                                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                    </rdf:Description>
+                                                </rdf:rest>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#isEligibleFor"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16/s"/>
+                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/jithesh/ontologies/2026/10/untitled-ontology-16#InternshipPreparationProgram"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
